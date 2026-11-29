@@ -404,14 +404,14 @@ public class PlayerCharacter : MonoBehaviour
         rb.gravityScale = previousGravity;
     }
 
-    private void UpdateCurrentChunk(Chunk newChunk)
+    public void UpdateCurrentChunk(Chunk newChunk)
     {
         currentChunk = newChunk;
         respawnPoint = newChunk.respawnPoint;
         cameraFollow.chunkBounds = newChunk.chunkBound;
     }
 
-    private IEnumerator RespawnPlayer()
+    public IEnumerator RespawnPlayer()
     {
         if (isRespawning) yield break;
 
