@@ -37,10 +37,16 @@ public class SceneLoaderManager : MonoBehaviour
             }
         }
 
+        //Bandaid fix just for the scene loader to not screw up the old level. DELETE LATER.
+        if(activeScene.name == "Level")
+        {
+            activeChunk = GameObject.Find("Chunk").GetComponent<Chunk>();
+        }
+
         if (player && activeChunk)
         {
             player.UpdateCurrentChunk(activeChunk);
-            player.StartCoroutine(player.RespawnPlayer());
+            player.transform.position = activeChunk.respawnPoint.transform.position;
         }
     }
 

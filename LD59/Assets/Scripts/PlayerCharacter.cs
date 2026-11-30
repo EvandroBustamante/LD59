@@ -411,7 +411,7 @@ public class PlayerCharacter : MonoBehaviour
         cameraFollow.chunkBounds = newChunk.chunkBound;
     }
 
-    public IEnumerator RespawnPlayer()
+    private IEnumerator RespawnPlayer()
     {
         if (isRespawning) yield break;
 
@@ -420,7 +420,7 @@ public class PlayerCharacter : MonoBehaviour
         DisablePlayerControls();
         cameraFollow.canFollow = false;
         isRespawning = true;
-        batteryAnimator.SetTrigger("respawn");
+        batteryAnimator.SetBool("death", false);
         batterySr.enabled = false;
         AudioManager.Instance.PlayCharacterDeath();
 
@@ -471,7 +471,7 @@ public class PlayerCharacter : MonoBehaviour
         dieTimer = timeToDie;
 
         batterySr.enabled = true;
-        batteryAnimator.SetTrigger("death");
+        batteryAnimator.SetBool("death", true);
 
         float animSpeed = 1 / timeToDie;
         batteryAnimator.SetFloat("animSpeed", animSpeed);
@@ -481,7 +481,7 @@ public class PlayerCharacter : MonoBehaviour
             if(currentSignal != SignalType.NoSignal)
             {
                 batterySr.enabled = false;
-                batteryAnimator.SetTrigger("respawn");
+                batteryAnimator.SetBool("death", false);
                 yield break;
             }
 
