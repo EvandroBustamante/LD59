@@ -48,6 +48,16 @@ public class SceneLoaderManager : MonoBehaviour
             player.UpdateCurrentChunk(activeChunk);
             player.transform.position = activeChunk.respawnPoint.transform.position;
         }
+
+        //BANDAID FIX TO KEEP OLD CAMERA SIZE FOR THE OLD LEVEL. DELETE LATER:
+        if (activeScene.name == "Tutorial" || activeScene.name == "Level")
+        {
+            FindAnyObjectByType<Camera>().orthographicSize = 1.5f;
+        }
+        else
+        {
+            FindAnyObjectByType<Camera>().orthographicSize = 1.832f;
+        }
     }
 
     //private IEnumerator StartSetup()

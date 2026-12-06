@@ -555,6 +555,11 @@ public class PlayerCharacter : MonoBehaviour
             tutorialInteractRef = collision.GetComponent<ChangeSceneInteractable>();
         }
 
+        if (collision.CompareTag("Checkpoint"))
+        {
+            currentChunk.respawnPoint = collision.transform;
+        }
+
         if (collision.CompareTag("Interactable") && collision.GetComponent<EndGameInteractable>())
         {
             canInteract = true;

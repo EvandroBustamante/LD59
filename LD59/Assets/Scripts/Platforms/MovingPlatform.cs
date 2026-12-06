@@ -2,6 +2,7 @@ using DG.Tweening;
 using System.Collections;
 using UnityEngine;
 using FMODUnity;
+using UnityEngine.InputSystem.Editor;
 
 
 [RequireComponent(typeof(StudioEventEmitter))]
@@ -12,8 +13,10 @@ public class MovingPlatform : Platform
     public Transform pointB;
     public float speed;
     public bool isPlatform;
+    public bool activateOnStep = false;
 
     private bool goingA = false;
+    private bool playerOnIt = false;
     private Transform currentTarget;
 
 
@@ -21,11 +24,13 @@ public class MovingPlatform : Platform
     {
         transform.localScale = new Vector3(1f, 1f, 1f);
         StartCoroutine(DelayStart());
+
+        if (!activateOnStep) playerOnIt = true;
     }
 
     private void Update()
     {
-        if (canWork)
+        if (canWork && playerOnIt)
         {
             if (goingA)
             {
@@ -34,6 +39,8 @@ public class MovingPlatform : Platform
                 if (Vector3.Distance(transform.position, pointA.position) < 0.15f)
                 {
                     goingA = false;
+
+                    if (activateOnStep) playerOnIt = false;
                 }
             }
             else if (!goingA)
@@ -70,6 +77,8 @@ public class MovingPlatform : Platform
         if (collision.gameObject.CompareTag("Player") && collision.gameObject.GetComponent<PlayerCharacter>().GetIsGrounded())
         {
             collision.transform.SetParent(this.transform);
+
+            if (activateOnStep) playerOnIt = true;
         }
     }
 

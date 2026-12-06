@@ -56,7 +56,6 @@ public class Antenna : MonoBehaviour
             
             if (disable)
             {
-                Debug.Log("here");
                 antenaTemp.GetComponent<AntennaSignal>().weakSignal.GetComponent<CircleCollider2D>().radius = Mathf.Lerp(maxWeakRadius, 0, t);
                 antenaTemp.GetComponent<AntennaSignal>().strongSignal.GetComponent<CircleCollider2D>().radius = Mathf.Lerp(maxStrongRadius, 0, t);
 
