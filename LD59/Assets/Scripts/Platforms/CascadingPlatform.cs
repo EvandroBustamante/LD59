@@ -33,17 +33,17 @@ public class CascadingPlatform : Platform
     protected override void Start()
     {
         base.Start();
-        PlayerCharacter.Instance.OnPlayerRespawn.AddListener(DeactivateAll);
+        PlayerCharacter.Instance.OnPlayerRespawn.AddListener(ResetOnRespawn);
     }
 
     private void OnDisable()
     {
-        PlayerCharacter.Instance.OnPlayerRespawn.RemoveListener(DeactivateAll);
+        PlayerCharacter.Instance.OnPlayerRespawn.RemoveListener(ResetOnRespawn);
     }
 
     private void OnDestroy()
     {
-        PlayerCharacter.Instance.OnPlayerRespawn.RemoveListener(DeactivateAll);
+        PlayerCharacter.Instance.OnPlayerRespawn.RemoveListener(ResetOnRespawn);
     }
 
     private void Update()
@@ -156,7 +156,7 @@ public class CascadingPlatform : Platform
         }
     }
 
-    private void DeactivateAll()
+    private void ResetOnRespawn()
     {
         StopAllCoroutines();
         for (int i = platformsToToggle.Count - 1; i >= 0; i--)
@@ -164,6 +164,7 @@ public class CascadingPlatform : Platform
             platformsToToggle[i].SetActive(false);
         }
         isOnLoop = false;
+        if (!activateOnStep) currentLoop = StartCoroutine(CascadeLoop());
     }
 
     private void OnCollisionEnter2D(Collision2D collision)

@@ -76,10 +76,13 @@ public class MovingPlatform : Platform
 
     private void ResetPositionOnRespawn()
     {
-        transform.position = pointA.transform.position;
-        currentTarget = pointB;
-        goingA = false;
-        if (activateOnStep) playerOnIt = false;
+        if (activateOnStep)
+        {
+            transform.position = pointA.transform.position;
+            currentTarget = pointB;
+            goingA = false;
+            playerOnIt = false;
+        }
     }
 
     private IEnumerator DelayStart()
