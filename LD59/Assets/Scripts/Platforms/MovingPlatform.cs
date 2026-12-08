@@ -28,6 +28,22 @@ public class MovingPlatform : Platform
         if (!activateOnStep) playerOnIt = true;
     }
 
+    protected override void Start()
+    {
+        base.Start();
+        PlayerCharacter.Instance.OnPlayerRespawn.AddListener(ResetPositionOnRespawn);
+    }
+
+    private void OnDisable()
+    {
+        PlayerCharacter.Instance.OnPlayerRespawn.RemoveListener(ResetPositionOnRespawn);
+    }
+
+    private void OnDestroy()
+    {
+        PlayerCharacter.Instance.OnPlayerRespawn.RemoveListener(ResetPositionOnRespawn);
+    }
+
     private void Update()
     {
         if (canWork && playerOnIt)
@@ -56,6 +72,14 @@ public class MovingPlatform : Platform
             transform.position = Vector3.MoveTowards(transform.position, currentTarget.transform.position, speed * Time.deltaTime);
         }
 
+    }
+
+    private void ResetPositionOnRespawn()
+    {
+        transform.position = pointA.transform.position;
+        currentTarget = pointB;
+        goingA = false;
+        if (activateOnStep) playerOnIt = false;
     }
 
     private IEnumerator DelayStart()

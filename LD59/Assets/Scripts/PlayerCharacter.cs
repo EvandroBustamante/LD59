@@ -1,9 +1,12 @@
 using System.Collections;
 using UnityEngine;
 using DG.Tweening;
+using UnityEngine.Events;
 
 public class PlayerCharacter : MonoBehaviour
 {
+    public static PlayerCharacter Instance { get; private set; }
+
     [Header("Player Attributes")]
     public float moveSpeed = 5f;
     public float moveSpeedOutOfSignal = 4.5f;
@@ -80,6 +83,8 @@ public class PlayerCharacter : MonoBehaviour
     private Collider2D col;
     private Animator batteryAnimator;
 
+    public UnityEvent OnPlayerRespawn;
+
     [Header("VFX")]
     public ParticleSystem jumpVFX;
     public ParticleSystem runVFX;
@@ -88,6 +93,17 @@ public class PlayerCharacter : MonoBehaviour
     public ParticleSystem deathDust;
 
     private float runVFXtimer;
+
+    private void Awake()
+    {
+        if (Instance != null && Instance != this)
+        {
+            Destroy(gameObject);
+            return;
+        }
+
+        Instance = this;
+    }
 
     private void Start()
     {
@@ -445,6 +461,7 @@ public class PlayerCharacter : MonoBehaviour
         transform.position = respawnPoint.transform.position;
         col.enabled = true;
         AudioManager.Instance.PlaySpawnInGame();
+        OnPlayerRespawn.Invoke();
 
         yield return new WaitForSeconds(0.5f);
 

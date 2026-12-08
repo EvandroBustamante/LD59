@@ -9,6 +9,7 @@ TagManager:
   - WeakSignal
   - StrongSignal
   - Interactable
+  - Checkpoint
   layers:
   - Default
   - TransparentFX

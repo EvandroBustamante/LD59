@@ -9,6 +9,7 @@ public class CascadingPlatform : Platform
     public float timeAlive;
     public float timeDead;
     public List<GameObject> platformsToToggle;
+    public bool activateOnStep = false;
 
     //public SpriteRenderer sprite1;
     //public SpriteRenderer spritecas1;
@@ -17,30 +18,56 @@ public class CascadingPlatform : Platform
 
     private float timer;
     private bool isAlive;
+    private bool playerOnIt = false;
+    private bool isOnLoop = false;
+
+    private Coroutine currentLoop;
 
     private void Awake()
     {
-        timer = timeDead;
+        //timer = timeDead;
         //SetupSpriteSizes();
+        if (!activateOnStep) currentLoop = StartCoroutine(CascadeLoop());
+    }
+
+    protected override void Start()
+    {
+        base.Start();
+        PlayerCharacter.Instance.OnPlayerRespawn.AddListener(DeactivateAll);
+    }
+
+    private void OnDisable()
+    {
+        PlayerCharacter.Instance.OnPlayerRespawn.RemoveListener(DeactivateAll);
+    }
+
+    private void OnDestroy()
+    {
+        PlayerCharacter.Instance.OnPlayerRespawn.RemoveListener(DeactivateAll);
     }
 
     private void Update()
     {
         if (canWork)
         {
-            timer -= Time.deltaTime;
+            //timer -= Time.deltaTime;
 
-            if (isAlive && timer < 0)
+            //if (isAlive && timer < 0)
+            //{
+            //    StartCoroutine(CascadeToggle(false));
+            //    timer = timeDead;
+            //    isAlive = false;
+            //}
+            //else if (!isAlive && timer < 0 && playerOnIt)
+            //{
+            //    StartCoroutine(CascadeToggle(true));
+            //    timer = timeAlive;
+            //    isAlive = true;
+            //}
+
+            if(activateOnStep && playerOnIt && !isOnLoop)
             {
-                StartCoroutine(CascadeToggle(false));
-                timer = timeDead;
-                isAlive = false;
-            }
-            else if (!isAlive && timer < 0)
-            {
-                StartCoroutine(CascadeToggle(true));
-                timer = timeAlive;
-                isAlive = true;
+                currentLoop = StartCoroutine(CascadeLoop());
             }
         }
     }
@@ -69,6 +96,41 @@ public class CascadingPlatform : Platform
     //    }
     //}
 
+    private IEnumerator CascadeLoop()
+    {
+        yield return new WaitUntil(() => canWork = true);
+
+        isOnLoop = true;
+        for (int i = 0; i < platformsToToggle.Count; i++)
+        {
+            platformsToToggle[i].SetActive(true);
+            AudioManager.Instance.PlayCascadingPlatform(platformsToToggle[i]);
+            yield return new WaitForSeconds(delayBetweenActivations);
+        }
+
+        yield return new WaitForSeconds(timeAlive);
+
+        for (int i = platformsToToggle.Count - 1; i >= 0; i--)
+        {
+            platformsToToggle[i].SetActive(false);
+            AudioManager.Instance.PlayCascadingPlatform(platformsToToggle[i]);
+            yield return new WaitForSeconds(delayBetweenDeactivations);
+        }
+
+        if (!activateOnStep)
+        {
+            yield return new WaitForSeconds(timeDead);
+
+            currentLoop = StartCoroutine(CascadeLoop());
+        }
+        else
+        {
+            yield return new WaitForSeconds(1f);
+        }
+
+        isOnLoop = false;
+    }
+
     private IEnumerator CascadeToggle(bool activate)
     {
         if (activate)
@@ -88,6 +150,40 @@ public class CascadingPlatform : Platform
                 platformsToToggle[i].SetActive(false);
                 AudioManager.Instance.PlayCascadingPlatform(platformsToToggle[i]);
                 yield return new WaitForSeconds(delayBetweenDeactivations);
+            }
+
+            playerOnIt = false;
+        }
+    }
+
+    private void DeactivateAll()
+    {
+        StopAllCoroutines();
+        for (int i = platformsToToggle.Count - 1; i >= 0; i--)
+        {
+            platformsToToggle[i].SetActive(false);
+        }
+        isOnLoop = false;
+    }
+
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        if (collision.gameObject.CompareTag("Player") && collision.gameObject.GetComponent<PlayerCharacter>().GetIsGrounded())
+        {
+            if (activateOnStep)
+            {
+                playerOnIt = true;
+            }
+        }
+    }
+
+    private void OnCollisionExit2D(Collision2D collision)
+    {
+        if (collision.gameObject.CompareTag("Player"))
+        {
+            if (activateOnStep)
+            {
+                playerOnIt = false;
             }
         }
     }

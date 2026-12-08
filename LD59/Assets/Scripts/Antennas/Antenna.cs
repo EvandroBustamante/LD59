@@ -38,7 +38,7 @@ public class Antenna : MonoBehaviour
 
     public void DisableAllSignals()
     {
-        Debug.Log("here1");
+        //Debug.Log("here1");
         antenaTemp = unlockableSignals[lastIndex].gameObject;
         disable = true;
         t = 0;

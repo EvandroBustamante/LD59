@@ -8,7 +8,7 @@ public class Platform : MonoBehaviour
 
     [HideInInspector] public bool canWork = false;
 
-    private void Start()
+    protected virtual void Start()
     {
         StartCoroutine(WaitWorldDelay());
     }
