@@ -575,6 +575,7 @@ public class PlayerCharacter : MonoBehaviour
         if (collision.CompareTag("Checkpoint"))
         {
             currentChunk.respawnPoint = collision.transform;
+            collision.gameObject.SetActive(false);
         }
 
         if (collision.CompareTag("Interactable") && collision.GetComponent<EndGameInteractable>())
