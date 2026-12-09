@@ -18,11 +18,14 @@ public class MovingPlatform : Platform
     private bool goingA = false;
     private bool playerOnIt = false;
     private Transform currentTarget;
+    private Vector3 initialPosition;
 
 
     private void Awake()
     {
         transform.localScale = new Vector3(1f, 1f, 1f);
+
+        initialPosition = transform.position;
         StartCoroutine(DelayStart());
 
         if (!activateOnStep) playerOnIt = true;
@@ -82,6 +85,13 @@ public class MovingPlatform : Platform
             currentTarget = pointB;
             goingA = false;
             playerOnIt = false;
+        }
+        else
+        {
+            transform.position = initialPosition;
+            goingA = false;
+            canWork = false;
+            StartCoroutine(WaitWorldDelay());
         }
     }
 

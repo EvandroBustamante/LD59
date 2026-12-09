@@ -13,7 +13,7 @@ public class Platform : MonoBehaviour
         StartCoroutine(WaitWorldDelay());
     }
 
-    private IEnumerator WaitWorldDelay()
+    public IEnumerator WaitWorldDelay()
     {
         yield return new WaitForSeconds(worldDelay);
         canWork = true;
