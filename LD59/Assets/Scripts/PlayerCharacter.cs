@@ -458,7 +458,7 @@ public class PlayerCharacter : MonoBehaviour
         animator.SetTrigger("respawn");
         rb.linearVelocity = new Vector3(0, 0, 0);
         cameraFollow.canFollow = true;
-        transform.position = respawnPoint.transform.position;
+        transform.position = currentChunk.respawnPoint.position;
         col.enabled = true;
         AudioManager.Instance.PlaySpawnInGame();
         OnPlayerRespawn.Invoke();
