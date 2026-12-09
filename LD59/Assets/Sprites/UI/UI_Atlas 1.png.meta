@@ -1,0 +1,1651 @@
+fileFormatVersion: 2
+guid: 1a1a43c26243135489c0c989093d1134
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6204748460569572671
+    second: UI_Atlas 1_0
+  - first:
+      213: -4559856648670150183
+    second: UI_Atlas 1_1
+  - first:
+      213: -2000725667079026082
+    second: UI_Atlas 1_2
+  - first:
+      213: -4656440253231345376
+    second: UI_Atlas 1_3
+  - first:
+      213: 419259072266642147
+    second: UI_Atlas 1_4
+  - first:
+      213: -8329187146452735139
+    second: UI_Atlas 1_5
+  - first:
+      213: -7951058695701781770
+    second: UI_Atlas 1_6
+  - first:
+      213: -8205596859236929248
+    second: UI_Atlas 1_7
+  - first:
+      213: -4027963893351853517
+    second: UI_Atlas 1_8
+  - first:
+      213: 3266965060345168693
+    second: UI_Atlas 1_9
+  - first:
+      213: -5316396528324798748
+    second: UI_Atlas 1_10
+  - first:
+      213: -7102420153085366252
+    second: UI_Atlas 1_11
+  - first:
+      213: -8646247735103763654
+    second: UI_Atlas 1_12
+  - first:
+      213: -2983939822906225103
+    second: UI_Atlas 1_13
+  - first:
+      213: 3171862880929125843
+    second: UI_Atlas 1_14
+  - first:
+      213: 8668606088767577993
+    second: UI_Atlas 1_15
+  - first:
+      213: -5510747220321362984
+    second: UI_Atlas 1_16
+  - first:
+      213: -7070012411159639640
+    second: UI_Atlas 1_17
+  - first:
+      213: 8344016983456519194
+    second: UI_Atlas 1_18
+  - first:
+      213: 96185237144491895
+    second: UI_Atlas 1_19
+  - first:
+      213: 5093177836433867626
+    second: UI_Atlas 1_20
+  - first:
+      213: 5326906673758763304
+    second: UI_Atlas 1_21
+  - first:
+      213: 3081355185260258459
+    second: UI_Atlas 1_22
+  - first:
+      213: 2469405257350667816
+    second: UI_Atlas 1_23
+  - first:
+      213: -3525263591841903956
+    second: UI_Atlas 1_24
+  - first:
+      213: -2015510588860361227
+    second: UI_Atlas 1_25
+  - first:
+      213: -5759631628775711935
+    second: UI_Atlas 1_26
+  - first:
+      213: 479616342872916761
+    second: UI_Atlas 1_27
+  - first:
+      213: 1213368686427648284
+    second: UI_Atlas 1_28
+  - first:
+      213: -3759120169092876239
+    second: UI_Atlas 1_29
+  - first:
+      213: 2400568589211654453
+    second: UI_Atlas 1_30
+  - first:
+      213: 1157198936138174461
+    second: UI_Atlas 1_31
+  - first:
+      213: 3312236890142127168
+    second: UI_Atlas 1_32
+  - first:
+      213: -4415676123319861649
+    second: UI_Atlas 1_33
+  - first:
+      213: 1369377642496705778
+    second: UI_Atlas 1_34
+  - first:
+      213: -3430994539759830096
+    second: UI_Atlas 1_35
+  - first:
+      213: 1380238615597702124
+    second: UI_Atlas 1_36
+  - first:
+      213: 1711164433529468703
+    second: UI_Atlas 1_37
+  - first:
+      213: 7320277937130215990
+    second: UI_Atlas 1_38
+  - first:
+      213: -4598016196346242389
+    second: UI_Atlas 1_39
+  - first:
+      213: 8700251376030222917
+    second: UI_Atlas 1_40
+  - first:
+      213: 1520671413097936789
+    second: UI_Atlas 1_41
+  - first:
+      213: 2080786493261002170
+    second: UI_Atlas 1_42
+  - first:
+      213: -3632320348530688749
+    second: UI_Atlas 1_43
+  - first:
+      213: -4023112796536795953
+    second: UI_Atlas 1_44
+  - first:
+      213: 5773589584759587733
+    second: UI_Atlas 1_45
+  - first:
+      213: -5515188366857573775
+    second: UI_Atlas 1_46
+  - first:
+      213: -8193783287240233285
+    second: UI_Atlas 1_47
+  - first:
+      213: -3747319832576007103
+    second: UI_Atlas 1_48
+  - first:
+      213: 3542044216218450468
+    second: UI_Atlas 1_49
+  - first:
+      213: 8244939147314865314
+    second: UI_Atlas 1_50
+  - first:
+      213: -634497906966110473
+    second: UI_Atlas 1_51
+  - first:
+      213: 6452891382119106496
+    second: UI_Atlas 1_52
+  - first:
+      213: 6775487715438657457
+    second: UI_Atlas 1_53
+  - first:
+      213: -6581117743772941061
+    second: UI_Atlas 1_54
+  - first:
+      213: -3674814109414266940
+    second: UI_Atlas 1_55
+  - first:
+      213: -4827943897718299358
+    second: UI_Atlas 1_56
+  - first:
+      213: -6155924418723871701
+    second: UI_Atlas 1_57
+  - first:
+      213: 668413710977196334
+    second: UI_Atlas 1_58
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: UI_Atlas 1_0
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 243
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ca4917362e44e9a0800000000000000
+      internalID: -6204748460569572671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_1
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 243
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d10055898228b0c0800000000000000
+      internalID: -4559856648670150183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_2
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 244
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5a8fb82b9efb34e0800000000000000
+      internalID: -2000725667079026082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_3
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 243
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 021d054b240016fb0800000000000000
+      internalID: -4656440253231345376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_4
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 242
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e22057a7e181d500800000000000000
+      internalID: 419259072266642147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_5
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 199
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5b6fe39b68c86c80800000000000000
+      internalID: -8329187146452735139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_6
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 199
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f22a662e3a28a190800000000000000
+      internalID: -7951058695701781770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_7
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 199
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0213f13b12ddf1e80800000000000000
+      internalID: -8205596859236929248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_8
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 226
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 332d9a81e2cc918c0800000000000000
+      internalID: -4027963893351853517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_9
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 226
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5338c7bc967965d20800000000000000
+      internalID: 3266965060345168693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_10
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 226
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e69414668d5836b0800000000000000
+      internalID: -5316396528324798748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_11
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 226
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41075c140822f6d90800000000000000
+      internalID: -7102420153085366252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_12
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 226
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3b4d15ae7b520880800000000000000
+      internalID: -8646247735103763654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_13
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 210
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13e48886a8ae696d0800000000000000
+      internalID: -2983939822906225103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_14
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 211
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d517062c78b40c20800000000000000
+      internalID: 3171862880929125843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_15
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 211
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98f97ca3f431d4870800000000000000
+      internalID: 8668606088767577993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_16
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 211
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8db16cda994e583b0800000000000000
+      internalID: -5510747220321362984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_17
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 211
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a90a3bab2542ed90800000000000000
+      internalID: -7070012411159639640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_18
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 200
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1490caec37ebc370800000000000000
+      internalID: 8344016983456519194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_19
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 196
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77752aca6f7b55100800000000000000
+      internalID: 96185237144491895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_20
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 200
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a638886e14a9ea640800000000000000
+      internalID: 5093177836433867626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_21
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 196
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8297c098569fce940800000000000000
+      internalID: 5326906673758763304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_22
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 200
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b94ee3c173c23ca20800000000000000
+      internalID: 3081355185260258459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_23
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 196
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82e5ed28ff6154220800000000000000
+      internalID: 2469405257350667816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_24
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 193
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caa45acd07fb31fc0800000000000000
+      internalID: -3525263591841903956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_25
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 193
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f590fd4cc77704e0800000000000000
+      internalID: -2015510588860361227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_26
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 193
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14b18b9ac8da110b0800000000000000
+      internalID: -5759631628775711935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_27
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 176
+        width: 40
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9138961d580f7a600800000000000000
+      internalID: 479616342872916761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_28
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 176
+        width: 40
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c113a104460c6d010800000000000000
+      internalID: 1213368686427648284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_29
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 176
+        width: 40
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13876357f1ce4dbc0800000000000000
+      internalID: -3759120169092876239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_30
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 176
+        width: 40
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 539dbe2c968805120800000000000000
+      internalID: 2400568589211654453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_31
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 176
+        width: 40
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dffc9f22d423f0010800000000000000
+      internalID: 1157198936138174461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_32
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 151
+        width: 42
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 044bdd017ed67fd20800000000000000
+      internalID: 3312236890142127168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_33
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 151
+        width: 42
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6e785a06fd58b2c0800000000000000
+      internalID: -4415676123319861649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_34
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 151
+        width: 42
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f4c068e5b1010310800000000000000
+      internalID: 1369377642496705778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_35
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 151
+        width: 42
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bb7f4fe4a8a260d0800000000000000
+      internalID: -3430994539759830096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_36
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 151
+        width: 42
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceb5af345b7972310800000000000000
+      internalID: 1380238615597702124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_37
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 95
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f177ec47cf64fb710800000000000000
+      internalID: 1711164433529468703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_38
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 95
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63a96c3dff9d69560800000000000000
+      internalID: 7320277937130215990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_39
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 95
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baa1a4971a09030c0800000000000000
+      internalID: -4598016196346242389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_40
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 95
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54a82e4d7808db870800000000000000
+      internalID: 8700251376030222917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_41
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 130
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5973bc5e7928a1510800000000000000
+      internalID: 1520671413097936789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_42
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 130
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab5b0488a4070ec10800000000000000
+      internalID: 2080786493261002170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_43
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 121
+        width: 18
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31db76b43e7679dc0800000000000000
+      internalID: -3632320348530688749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_44
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 67
+        width: 50
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcc88171a380b28c0800000000000000
+      internalID: -4023112796536795953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_45
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 66
+        width: 42
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5938d763329ef1050800000000000000
+      internalID: 5773589584759587733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_46
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 67
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17a661ca66d1673b0800000000000000
+      internalID: -5515188366857573775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_47
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 67
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbe63854385d94e80800000000000000
+      internalID: -8193783287240233285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_48
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 67
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 144e7876778defbc0800000000000000
+      internalID: -3747319832576007103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_49
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 67
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42a7d66b27ed72130800000000000000
+      internalID: 3542044216218450468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_50
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 43
+        width: 50
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a42a6e8878eb6270800000000000000
+      internalID: 8244939147314865314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_51
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 42
+        width: 42
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fe5e8ce38fc137f0800000000000000
+      internalID: -634497906966110473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_52
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 43
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c7836de5864d8950800000000000000
+      internalID: 6452891382119106496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_53
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 43
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bf7ebadd2e570e50800000000000000
+      internalID: 6775487715438657457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_54
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 43
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf4c461c74c2ba4a0800000000000000
+      internalID: -6581117743772941061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_55
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 43
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c7e4c89900700dc0800000000000000
+      internalID: -3674814109414266940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_56
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 17
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2256cf4ca92bffcb0800000000000000
+      internalID: -4827943897718299358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_57
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 19
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b248fcd4b53c19aa0800000000000000
+      internalID: -6155924418723871701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Atlas 1_58
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 19
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e21ebcd8abea64900800000000000000
+      internalID: 668413710977196334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      UI_Atlas 1_0: -6204748460569572671
+      UI_Atlas 1_1: -4559856648670150183
+      UI_Atlas 1_10: -5316396528324798748
+      UI_Atlas 1_11: -7102420153085366252
+      UI_Atlas 1_12: -8646247735103763654
+      UI_Atlas 1_13: -2983939822906225103
+      UI_Atlas 1_14: 3171862880929125843
+      UI_Atlas 1_15: 8668606088767577993
+      UI_Atlas 1_16: -5510747220321362984
+      UI_Atlas 1_17: -7070012411159639640
+      UI_Atlas 1_18: 8344016983456519194
+      UI_Atlas 1_19: 96185237144491895
+      UI_Atlas 1_2: -2000725667079026082
+      UI_Atlas 1_20: 5093177836433867626
+      UI_Atlas 1_21: 5326906673758763304
+      UI_Atlas 1_22: 3081355185260258459
+      UI_Atlas 1_23: 2469405257350667816
+      UI_Atlas 1_24: -3525263591841903956
+      UI_Atlas 1_25: -2015510588860361227
+      UI_Atlas 1_26: -5759631628775711935
+      UI_Atlas 1_27: 479616342872916761
+      UI_Atlas 1_28: 1213368686427648284
+      UI_Atlas 1_29: -3759120169092876239
+      UI_Atlas 1_3: -4656440253231345376
+      UI_Atlas 1_30: 2400568589211654453
+      UI_Atlas 1_31: 1157198936138174461
+      UI_Atlas 1_32: 3312236890142127168
+      UI_Atlas 1_33: -4415676123319861649
+      UI_Atlas 1_34: 1369377642496705778
+      UI_Atlas 1_35: -3430994539759830096
+      UI_Atlas 1_36: 1380238615597702124
+      UI_Atlas 1_37: 1711164433529468703
+      UI_Atlas 1_38: 7320277937130215990
+      UI_Atlas 1_39: -4598016196346242389
+      UI_Atlas 1_4: 419259072266642147
+      UI_Atlas 1_40: 8700251376030222917
+      UI_Atlas 1_41: 1520671413097936789
+      UI_Atlas 1_42: 2080786493261002170
+      UI_Atlas 1_43: -3632320348530688749
+      UI_Atlas 1_44: -4023112796536795953
+      UI_Atlas 1_45: 5773589584759587733
+      UI_Atlas 1_46: -5515188366857573775
+      UI_Atlas 1_47: -8193783287240233285
+      UI_Atlas 1_48: -3747319832576007103
+      UI_Atlas 1_49: 3542044216218450468
+      UI_Atlas 1_5: -8329187146452735139
+      UI_Atlas 1_50: 8244939147314865314
+      UI_Atlas 1_51: -634497906966110473
+      UI_Atlas 1_52: 6452891382119106496
+      UI_Atlas 1_53: 6775487715438657457
+      UI_Atlas 1_54: -6581117743772941061
+      UI_Atlas 1_55: -3674814109414266940
+      UI_Atlas 1_56: -4827943897718299358
+      UI_Atlas 1_57: -6155924418723871701
+      UI_Atlas 1_58: 668413710977196334
+      UI_Atlas 1_6: -7951058695701781770
+      UI_Atlas 1_7: -8205596859236929248
+      UI_Atlas 1_8: -4027963893351853517
+      UI_Atlas 1_9: 3266965060345168693
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
