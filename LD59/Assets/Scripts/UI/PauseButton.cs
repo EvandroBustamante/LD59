@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 public class PauseButton : MonoBehaviour
@@ -22,7 +23,7 @@ public class PauseButton : MonoBehaviour
         myButton.onClick.AddListener(OnButtonClicked);
         musicSlider.onValueChanged.AddListener(OnMusicValueChanged);
         sfxSlider.onValueChanged.AddListener(OnSFXValueChanged);
-        quitButton.onClick.AddListener(QuitButton);
+        quitButton.onClick.AddListener(ReturnToMenu);
     }
 
     private void OnDestroy()
@@ -30,7 +31,7 @@ public class PauseButton : MonoBehaviour
         myButton.onClick.RemoveListener(OnButtonClicked);
         musicSlider.onValueChanged.RemoveListener(OnMusicValueChanged);
         sfxSlider.onValueChanged.RemoveListener(OnSFXValueChanged);
-        quitButton.onClick.RemoveListener(QuitButton);
+        quitButton.onClick.RemoveListener(ReturnToMenu);
     }
 
     private void OnButtonClicked()
@@ -55,6 +56,11 @@ public class PauseButton : MonoBehaviour
     private void OnSFXValueChanged(float value)
     {
         AudioManager.Instance.SetSFXVolume(value);
+    }
+
+    private void ReturnToMenu()
+    {
+        SceneManager.LoadScene("Menu");
     }
 
     private void QuitButton()
