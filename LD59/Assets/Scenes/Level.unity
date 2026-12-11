@@ -45594,6 +45594,22 @@ PrefabInstance:
       propertyPath: m_Material
       value: 
       objectReference: {fileID: 6200000, guid: c67090374eda4bd4aa7af93a27d1057d, type: 2}
+    - target: {fileID: 5890590980530256420, guid: 07d7c4f96c827a841ad0d26cef4d7ed8, type: 3}
+      propertyPath: m_Color.a
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7226694946560813058, guid: 07d7c4f96c827a841ad0d26cef4d7ed8, type: 3}
+      propertyPath: m_SortingLayer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7226694946560813058, guid: 07d7c4f96c827a841ad0d26cef4d7ed8, type: 3}
+      propertyPath: m_SortingOrder
+      value: -1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7226694946560813058, guid: 07d7c4f96c827a841ad0d26cef4d7ed8, type: 3}
+      propertyPath: m_SortingLayerID
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8190320911083759278, guid: 07d7c4f96c827a841ad0d26cef4d7ed8, type: 3}
       propertyPath: m_Size.x
       value: 324
