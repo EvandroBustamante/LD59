@@ -52,7 +52,7 @@ public class SceneLoaderManager : MonoBehaviour
         //BANDAID FIX TO KEEP OLD CAMERA SIZE FOR THE OLD LEVEL. DELETE LATER:
         if (activeScene.name == "Tutorial" || activeScene.name == "Level")
         {
-            FindAnyObjectByType<Camera>().orthographicSize = 1.5f;
+            FindAnyObjectByType<Camera>().orthographicSize = 1.08f;
         }
         else
         {
