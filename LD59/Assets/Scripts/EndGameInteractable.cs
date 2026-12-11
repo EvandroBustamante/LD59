@@ -1,6 +1,8 @@
 using System.Collections;
 using TMPro;
+using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 public class EndGameInteractable : MonoBehaviour
@@ -11,11 +13,6 @@ public class EndGameInteractable : MonoBehaviour
 
     private PlayerCharacter player;
 
-    private void Start()
-    {
-        player = FindAnyObjectByType<PlayerCharacter>();
-    }
-
     public void TriggerEnd()
     {
         StartCoroutine(EndScreen());
@@ -23,7 +20,7 @@ public class EndGameInteractable : MonoBehaviour
 
     public IEnumerator EndScreen()
     {
-        player.DisablePlayerControls();
+        PlayerCharacter.Instance.DisablePlayerControls();
 
         blackScreen.SetActive(true);
         messageText.text = "Delivering message in 5...";
@@ -52,7 +49,6 @@ public class EndGameInteractable : MonoBehaviour
 
         yield return new WaitForSeconds(3f);
 
-        Debug.Log("GAME QUIT");
-        Application.Quit();
+        SceneManager.LoadScene("Menu");
     }
 }

@@ -901,6 +901,10 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2722396440866072944, guid: 4e4ff914bfdcc2844ba6eb726bb01017, type: 3}
+      propertyPath: m_Name
+      value: BlueScreen
+      objectReference: {fileID: 0}
     - target: {fileID: 2794778676227076680, guid: 4e4ff914bfdcc2844ba6eb726bb01017, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: 9.457214
@@ -1049,6 +1053,10 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7934673514955056123, guid: 4e4ff914bfdcc2844ba6eb726bb01017, type: 3}
+      propertyPath: m_Name
+      value: BlackScreen
+      objectReference: {fileID: 0}
     - target: {fileID: 8027180037687278108, guid: 4e4ff914bfdcc2844ba6eb726bb01017, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -1069,11 +1077,16 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 10.799988
       objectReference: {fileID: 0}
+    - target: {fileID: 9027276626457007476, guid: 4e4ff914bfdcc2844ba6eb726bb01017, type: 3}
+      propertyPath: m_Name
+      value: EndGameText
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 7858900593237714923, guid: 4e4ff914bfdcc2844ba6eb726bb01017, type: 3}
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 2931998636572138306, guid: 4e4ff914bfdcc2844ba6eb726bb01017, type: 3}
-      insertIndex: 8
+      insertIndex: 7
       addedObject: {fileID: 939584340}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 4e4ff914bfdcc2844ba6eb726bb01017, type: 3}
